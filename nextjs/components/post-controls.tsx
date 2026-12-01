@@ -9,7 +9,8 @@ export function LogoutButton() {
 
   return (
     <form action={action} className="relative">
-      <button className="btn btn-outline" disabled={pending}>{pending ? "Memproses…" : "Keluar"}</button>
+      <button className="btn btn-ghost border-neutral-content/35 text-neutral-content hover:bg-neutral-content/10"
+        disabled={pending}>{pending ? "Memproses…" : "Keluar"}</button>
       {state.message && (
         <div className="absolute right-0 z-10 mt-2 w-56">
           <FormNotice state={state} />

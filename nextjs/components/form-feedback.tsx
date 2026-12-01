@@ -12,7 +12,7 @@ export function FormNotice({ state }: { state: FormState }) {
 
 export function FieldError({ name, state }: { name: string; state: FormState }) {
   const message = state.errors?.[name]?.[0];
-  return message ? <p id={name + "-error"} className="text-sm text-red-700">{message}</p> : null;
+  return message ? <p id={name + "-error"} className="text-sm text-error">{message}</p> : null;
 }
 
 export function fieldErrorProps(name: string, state: FormState) {

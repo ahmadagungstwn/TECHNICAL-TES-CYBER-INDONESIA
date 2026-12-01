@@ -17,12 +17,14 @@ export function PostForm({ post }: { post?: Pick<Post, "id" | "title" | "content
       <div className="grid gap-1.5">
         <label htmlFor="title" className="text-sm font-medium">Judul</label>
         <input id="title" name="title" className="input w-full text-base" required maxLength={255}
+          placeholder="Catatan rapat pekan ini"
           value={title} onChange={(event) => setTitle(event.target.value)} {...fieldErrorProps("title", state)} />
         <FieldError name="title" state={state} />
       </div>
       <div className="grid gap-1.5">
         <label htmlFor="content" className="text-sm font-medium">Isi post</label>
         <textarea id="content" name="content" className="textarea w-full resize-y text-base" rows={9}
+          placeholder="Tulis ide, ringkasan, atau catatan Anda…"
           required maxLength={10000} value={content} onChange={(event) => setContent(event.target.value)}
           {...fieldErrorProps("content", state)} />
         <FieldError name="content" state={state} />

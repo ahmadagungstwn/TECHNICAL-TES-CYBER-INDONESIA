@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="id" data-theme="light">
+    <html lang="id" data-theme="ruang-post">
       <body className="min-h-screen bg-base-200 text-base-content antialiased">
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-20 focus:m-3 btn">
           Lewati ke konten
